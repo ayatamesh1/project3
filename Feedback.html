@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Heyamo Body Care</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="images/mermaid_fish_sea_ocean_cute_fantasy_beautiful-128.webp" type="image/png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #f6e6ff, #e0cfff);
+      color: #4b3f72;
+      padding: 10px;
+    }
+    header {
+      width: 100%;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #a35dbf;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 10px;
+    }
+    nav ul li {
+      margin: 5px 10px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #4b3f72;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #a35dbf;
+    }
+    .package-section {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .package-section img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    .package-section h2 {
+      margin-bottom: 15px;
+    }
+    .package-section p {
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #a35dbf;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #8b3bb0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #fff;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2 class="logo">Heyamo Body Care</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html">منتجاتي</a></li>
+        <li><a href="Cart.html">السلة</a></li>
+        <li><a href="contact.html">تواصلي معنا</a></li>
+        <li><a href="Feedback.html">باكج هيامو</a></li>
+        <li><a href="Feedback2.html">Feedback</a></li>
+        <li><a href="comingsoon.html">قريباً</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="package-section">
+    <img src="images/WhatsApp Image 2025-07-08 at 22.27.32_1f705b89.jpg" alt="باكج هيامو" />
+    <h2>💎 باكج هيامو الكامل</h2>
+    <p>احصلي على الباكج الكامل المميز الذي يضم:<br>
+    ✨ سكراب المُرجان<br>
+    ✨ زبدة اللؤلؤ<br>
+    ✨ كريم صَدَفة</p>
+    <p>💜 السعر: فقط 450₪ شامل التوصيل!<br>
+    (بدلاً من 500₪ عند الشراء منفصلاً)</p>
+    <p>كل منتج صُنع ليعانق بشرتك بلُطف ويُظهِر جمالك الطبيعي 🤍.</p>
+    <button id="addPackage" class="btn">أضيفي الباكج للسلة</button>
+  </section>
+
+  <footer>
+    <p>جميع الحقوق محفوظة © Aya Mahajne</p>
+  </footer>
+
+  <script>
+    const addPackageBtn = document.getElementById('addPackage');
+    addPackageBtn.addEventListener('click', () => {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      cart.push("💎 باكج هيامو الكامل (450₪ شامل التوصيل)");
+      localStorage.setItem('cart', JSON.stringify(cart));
+      alert("🎉 تمت إضافة الباكج إلى سلتك بنجاح!");
+      window.location.href = "Cart.html";
+    });
+  </script>
+
+</body>
+</html>
